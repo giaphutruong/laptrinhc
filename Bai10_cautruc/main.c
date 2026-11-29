@@ -9,7 +9,7 @@ struct DIEM
 	
 };
 
-
+// command
 struct HOCSINH 
 {
 	char HoTen[50];
